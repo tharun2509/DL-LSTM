@@ -29,9 +29,9 @@ Plot the training vs. validation loss curve across epochs and run inference on a
 
 ## PROGRAM
 
-### Name: Sabarish A
+### Name: Tharun DP
 
-### Register Number: 212225230232
+### Register Number: 212225240172
 
 ```python
 import warnings
